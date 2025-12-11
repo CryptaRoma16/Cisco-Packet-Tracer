@@ -1,0 +1,118 @@
+#### Getting Start with Cisco Packet Tracer
+
+commands:
+- show running-config
+- copy running-config starup-config
+- reload
+
+PDU - Protocol Data Unit
+  	- is a data packet that can be sent between devices
+	    to test connectivity and simulate network traffic
+	  
+ICMP - Internet Control Message Protocol
+	   - is the backbone for network diagnostics, primarily
+	     used by commands like ping
+
+ARP - Address Resolution Protocol
+
+Complex PDU
+Sequence Number: 1234
+Periodic Time: 5 sec interval
+
+PKA:
+- Create a Simple Network
+	Add network devices:
+  - add PC via LAN(DHCP), Laptop (change to wireless
+     WPC300N) DHCP
+  - add cable modem
+  - change display name
+  - add physical cabling: copper straight-through cable
+  - configure the end devices and verify connectivity
+    Desktop>Command Prompt> ipconfig /all
+	- ping cisco.srv
+ 
+#### Exploring the networking with Cisco Packet Tracer
+ - Create Realistic Structured Cabling with Physical Workspace
+   and cabling devices in a Rack
+   Add network devices:
+   - Install a patch panel in the wiring closet
+   - attach a wall mount in the office
+   - connect an additional wall mount and cables
+   - connect Office-SW1 to patch panel
+     G1/0/3 to Jack13
+   - Wall mount (next to Equipment cabinet) to Patch panel
+	   Punchdown1 to Punchdown13
+   - Additional Wall mount and cables
+     Office-SW1 to Patch panel0
+	   G1/0/21 to Jack21
+	   New wall mount (Next to window) to Patch panel0
+  	 Punchdown1 to Punchdown21
+
+- Connect Devices using wireless Technologies
+	- Connect a laptop to the Office WLAN
+	- Connect Devices with Bluetooth technology
+	- Tether a laptop to use a cellular network via the smartphone
+	- Remove Ethernet module PT-LAPTOP-NM-1CFE
+	- insert WPC300N
+	- Connect Employee SSIS WLAN
+	- Config - Wireless0 - verify IP configuration
+	- Open Web browser office.srv
+	
+- Edit topologies
+	- add an additional switch to the rack in the office
+	  network
+	- Connect a PC to the office network
+	- work with clusters
+	- Add a second home cluster to the network
+	- Add new Office-SW2 to Patch panel
+		FastEthernet0/1 to Jack 1
+		Office-SW2 to Office-SW1
+		Switchport GigabitEthernet0/1 to GigabitEthernet1/1/1
+	- Test connectivity ping Office-Admin
+	- Add new cluster "Second Home"
+		Cable modem, Home gateway, PC
+	- Place note "Second Home" cluster
+	
+- Monitor Your network using a network controller
+	Add network devices
+	- network controller (with GUI) admin, Cisco123
+	- Implement a network controller
+	- monitor the network
+	
+- Manage and Configure your network using a network controller
+	- Deploy a network controller
+	- device discovery
+	- add a new network device to the office network
+	- Global settings IPv4 default gateway, DNS server
+	- GigabitEthernet0 IPv4 configuration, static, subnetmask
+	- verify ping 192.168.20.5 (GUI)
+	- add credentials, student, studentpass, enable: Cisco123
+	- deploy new switch SW2 add the command configure
+	
+#### Exploring IoT with Cisco Packet Tracer
+- Add IoT Devices in PT
+	- Explore the Existing Smart Home Network
+	- Add Wireless IoT Devices to the Smart Home Network
+	- Add Wired IoT Devices to the Smart Home Network
+	
+- Connect Devices to a Home Gateway and Monitor Network
+	Part 1: Connect a Home Gateway to the Network
+	Part 2: Add End User Devices to the Network
+	Part 3: Connect IoT Devices to the Network
+	Part 4: Add Bluetooth Devices
+	
+- Connect and Control Devices Using a Registration Server
+	Part 1: Add a Registration Server to the Network
+	Part 2: Connect a Smartphone to a Laptop Using Tethering
+	
+- Modify and Monitor Environmental Controls in Packet Tracer
+	Part 1: Explore Environmental Controls
+	Part 2: Edit Environment Elements
+	
+- Create Your Own IoT Thing	
+	Part 1: Create Your Own Thing
+	Part 2: Save Your New Thing
+	
+- Modify an Existing Script for an IoT Thing
+	Part 1: Modify Your Thing
+	Part 2: Test Modified Thing
